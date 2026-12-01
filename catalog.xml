@@ -1357,23 +1357,6 @@
           <color>粉</color>
           <g:size>40</g:size>
         </item>        <item>
-          <g:id>629efae6ec8d8342fcae1945:629efaebec8d8342fcae1957</g:id>
-          <g:title>FM SHOES MIT雙釦厚底休閒拖鞋 粉(36-41)</g:title>
-          <g:description>    版 型 標準版(照原本尺寸購買)   產 地 台灣   鞋 面 EVA材質   內 裏 EVA腳床造型中底   鞋 底 EVA防滑大底   重 量 390公克 跟 型     筒 高  筒 圍  踝 圍 </g:description>
-          <g:link>https://www.fmshoes.com.tw/products/629efae6ec8d8342fcae1945?variation=629efaebec8d8342fcae1957</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/66e13c29d1ea0400109740a7/original.jpg?1726037033</g:image_link>
-          <g:product_type>FM SHOES 訂製 &gt; 拖鞋</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>399 TWD</g:price>
-          <g:item_group_id>f4b48eb49d4c35b5c2ccb8198e5b45779a2d2046</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <color>粉</color>
-          <g:size>41</g:size>
-        </item>        <item>
           <g:id>629efafcec8d8342fcae1977:629efafcec8d8342fcae197f</g:id>
           <g:title>FM SHOES MIT雙釦厚底休閒拖鞋 黑(36-41)</g:title>
           <g:description>    版 型 標準版(照原本尺寸購買)   產 地 台灣   鞋 面 EVA材質   內 裏 EVA腳床造型中底   鞋 底 EVA防滑大底   重 量 390公克 跟 型     筒 高  筒 圍  踝 圍 </g:description>
@@ -7267,26 +7250,6 @@
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>黑</color>
           <g:size>24</g:size>
-        </item>        <item>
-          <g:id>657bcda74093270017912880:657bcda44c7db00009a2aaef</g:id>
-          <g:title>D123483-B正版迪士尼飾片輕量防水洞洞鞋 黑</g:title>
-          <g:description>        </g:description>
-          <g:link>https://www.fmshoes.com.tw/products/657bcda74093270017912880?variation=657bcda44c7db00009a2aaef</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/66e15797e6fbe9002231796c/original.jpg?1726044054</g:image_link>
-          <g:product_type>國際選品 &gt; 正版迪士尼</g:product_type>
-          <g:custom_label_0>6450bf7d46117700146776b6</g:custom_label_0>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>1080 TWD</g:price>
-          <g:sale_price>759 TWD</g:sale_price>
-          <g:item_group_id>44b08fa92ac9683ea64f84aa6de54e5848f8a348</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>黑</color>
-          <g:size>27</g:size>
         </item>        <item>
           <g:id>657bcda74093270017912880:657bcda44c7db00009a2aaf0</g:id>
           <g:title>D123483-B正版迪士尼飾片輕量防水洞洞鞋 黑</g:title>
@@ -15351,7 +15314,7 @@
           <g:custom_label_0>628c5462c9c9100012ddd597,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
           <g:custom_label_1>628c537cf8a1b90024f10238,627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>preorder</g:availability>
           <g:price>2980 TWD</g:price>
           <g:item_group_id>ef6fb614721f6111b398bf2ba87df98023dcbc65</g:item_group_id>
           <g:brand>FM SHOES</g:brand>
@@ -15818,7 +15781,7 @@
           <g:custom_label_0>628c67614ec0e3001ea783ef,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
           <g:custom_label_1>628c5462c9c9100012ddd597,627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
-          <g:availability>preorder</g:availability>
+          <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
           <g:item_group_id>6e908e399e15e5d35163724ff548ce1f23ff526c</g:item_group_id>
           <g:brand>FM SHOES</g:brand>
@@ -16605,26 +16568,6 @@
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>杏</color>
           <g:size>38</g:size>
-        </item>        <item>
-          <g:id>67120d949a6c06000f7f2974:67120d919c09ba23e3adf6be</g:id>
-          <g:title>FM SHOES 美腿瘦瘦粗跟襪靴 杏(36-42)</g:title>
-          <g:description>        </g:description>
-          <g:link>https://www.fmshoes.com.tw/products/67120d949a6c06000f7f2974?variation=67120d919c09ba23e3adf6be</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/6721ec550a59193c01e000eb/original.jpg?1730276437</g:image_link>
-          <g:product_type>限時優惠 &gt; 11.25｜絕版品 $500</g:product_type>
-          <g:custom_label_0>63a522cf0b9d1d000e32c553,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c67614ec0e3001ea783ef,6b07f63d078fcce6ad24277c,628c5462c9c9100012ddd597,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>1680 TWD</g:price>
-          <g:item_group_id>91718fad442a377d3aae475b6ec3f4c76a49cfa0</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>杏</color>
-          <g:size>39</g:size>
         </item>        <item>
           <g:id>67120d949a6c06000f7f2974:67120d919c09ba23e3adf6bf</g:id>
           <g:title>FM SHOES 美腿瘦瘦粗跟襪靴 杏(36-42)</g:title>
@@ -17564,26 +17507,6 @@
           <color>油黑</color>
           <g:size>42</g:size>
         </item>        <item>
-          <g:id>676e68faf660be0011a3759d:676e68f9f45cad000b3ba160</g:id>
-          <g:title>FM SHOES 瑪莉珍尖頭小貓跟鞋 油黑(36-43)</g:title>
-          <g:description>FM SHOES 瑪莉珍尖頭小貓跟鞋 油黑(36-43)</g:description>
-          <g:link>https://www.fmshoes.com.tw/products/676e68faf660be0011a3759d?variation=676e68f9f45cad000b3ba160</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/6777a2ce2c3d2f000d2deeb6/original.jpg?1735893709</g:image_link>
-          <g:product_type>限時優惠 &gt; 11.24-12.8 OL跟鞋補助金｜$100</g:product_type>
-          <g:custom_label_0>628c5462c9c9100012ddd597,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,63a522cf0b9d1d000e32c553</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,6b07f63d078fcce6ad24277c</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>1480 TWD</g:price>
-          <g:item_group_id>4022d7f79fe8c931e46390c110ee1bd4701dba1f</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>油黑</color>
-          <g:size>43</g:size>
-        </item>        <item>
           <g:id>676e69aac43502000d4f31c8:676e69a8fb7e63000d4a7753</g:id>
           <g:title>FM SHOES 瑪莉珍尖頭小貓跟鞋 米(36-43)</g:title>
           <g:description>FM SHOES 瑪莉珍尖頭小貓跟鞋 米(36-43)</g:description>
@@ -17603,6 +17526,26 @@
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>米</color>
           <g:size>38</g:size>
+        </item>        <item>
+          <g:id>676e69aac43502000d4f31c8:676e69a8fb7e63000d4a7754</g:id>
+          <g:title>FM SHOES 瑪莉珍尖頭小貓跟鞋 米(36-43)</g:title>
+          <g:description>FM SHOES 瑪莉珍尖頭小貓跟鞋 米(36-43)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/676e69aac43502000d4f31c8?variation=676e69a8fb7e63000d4a7754</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6777a462b312b0000e7e6106/original.jpg?1735894114</g:image_link>
+          <g:product_type>限時優惠 &gt; 11.24-12.8 OL跟鞋補助金｜$100</g:product_type>
+          <g:custom_label_0>628c5462c9c9100012ddd597,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a522cf0b9d1d000e32c553</g:custom_label_0>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,6b07f63d078fcce6ad24277c,627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1480 TWD</g:price>
+          <g:item_group_id>78912534d7d0832768be3ea7ec13dba288629ee7</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>米</color>
+          <g:size>39</g:size>
         </item>        <item>
           <g:id>676e69aac43502000d4f31c8:676e69a8fb7e63000d4a7757</g:id>
           <g:title>FM SHOES 瑪莉珍尖頭小貓跟鞋 米(36-43)</g:title>
@@ -22080,7 +22023,7 @@
           <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c5462c9c9100012ddd597,627e1d42a926950021b28100</g:custom_label_0>
           <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>preorder</g:availability>
           <g:price>2980 TWD</g:price>
           <g:item_group_id>859e690d2de327ce17553c2db7dc7be4d9d50f20</g:item_group_id>
           <g:brand>FM SHOES</g:brand>
@@ -22270,7 +22213,7 @@
           <g:custom_label_0>628c67614ec0e3001ea783ef,628c5462c9c9100012ddd597,642a66d514ea9a001a4e6c84,628c537cf8a1b90024f10238</g:custom_label_0>
           <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>preorder</g:availability>
           <g:price>2980 TWD</g:price>
           <g:item_group_id>6e81c3e9f6eb3d6a009ddcb26530be1a9861edbb</g:item_group_id>
           <g:brand>FM SHOES</g:brand>
@@ -22754,6 +22697,25 @@
           <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>卡其</color>
+        </item>        <item>
+          <g:id>68cbbc5300026d00148c38c4:68cbbc512b9c890014743210</g:id>
+          <g:title>NEUTRAL +5°C 防潑水二穿保暖鞋 黑(36-45)</g:title>
+          <g:description>NEUTRAL +5°C 防潑水二穿保暖鞋 黑(36-45)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/68cbbc5300026d00148c38c4?variation=68cbbc512b9c890014743210</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/68f1b95178bdef0016b5719c/original.jpg?1760672081=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 男生機能鞋</g:product_type>
+          <g:custom_label_0>628c67614ec0e3001ea783ef,6b07f63d078fcce6ad24277c,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1280 TWD</g:price>
+          <g:item_group_id>0aeabaf6df3946fab3f632c3b41b104abf09fc1e</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
         </item>        <item>
           <g:id>68cbbc5300026d00148c38c4:68cbbc512b9c890014743211</g:id>
           <g:title>NEUTRAL +5°C 防潑水二穿保暖鞋 黑(36-45)</g:title>
@@ -28418,25 +28380,6 @@
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>米</color>
         </item>        <item>
-          <g:id>6965fb26470f9783df52aff0:6965fb24558daf0015e301bf</g:id>
-          <g:title>NEUTRAL X MrsBanana 香蕉太太聯名雙釦烤色減壓拖鞋  米(35-44)</g:title>
-          <g:description>NEUTRAL X MrsBanana 香蕉太太聯名雙釦烤色減壓拖鞋  米(35-44)</g:description>
-          <g:link>https://www.fmshoes.com.tw/products/6965fb26470f9783df52aff0?variation=6965fb24558daf0015e301bf</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/69898e1c70e84a36fd330c1c/original.jpg?1770622491=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 男生機能鞋</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,67d8cdf42e473200108b2b6c,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>1680 TWD</g:price>
-          <g:item_group_id>0c49f13a594b618671cc24ff390ddc5b5c089e34</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>米</color>
-        </item>        <item>
           <g:id>6965fb26470f9783df52aff0:6965fb24558daf0015e301c0</g:id>
           <g:title>NEUTRAL X MrsBanana 香蕉太太聯名雙釦烤色減壓拖鞋  米(35-44)</g:title>
           <g:description>NEUTRAL X MrsBanana 香蕉太太聯名雙釦烤色減壓拖鞋  米(35-44)</g:description>
@@ -29030,25 +28973,6 @@
           <g:title>NEUTRAL 經典學院風MIT德訓鞋 卡其(36-41)</g:title>
           <g:description>NEUTRAL 防潑水厚底小白鞋，經典的米白款式。選用防潑水超纖面料，搭配柔軟Q感厚底設計，既時尚又舒適，為您的步伐注入時尚與實用。</g:description>
           <g:link>https://www.fmshoes.com.tw/products/69660374d4c42017c96c88df?variation=696603715746d40010f8ba3c</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/698d1f738e2d63b8137b1556/original.jpg?1770856307=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 防潑水休閒鞋</g:product_type>
-          <g:custom_label_0>628c67614ec0e3001ea783ef,628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,6b07f63d078fcce6ad24277c</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>1480 TWD</g:price>
-          <g:item_group_id>295b70156daeefb07661a2ba51035820d83f5428</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>卡其</color>
-        </item>        <item>
-          <g:id>69660374d4c42017c96c88df:696603715746d40010f8ba3d</g:id>
-          <g:title>NEUTRAL 經典學院風MIT德訓鞋 卡其(36-41)</g:title>
-          <g:description>NEUTRAL 防潑水厚底小白鞋，經典的米白款式。選用防潑水超纖面料，搭配柔軟Q感厚底設計，既時尚又舒適，為您的步伐注入時尚與實用。</g:description>
-          <g:link>https://www.fmshoes.com.tw/products/69660374d4c42017c96c88df?variation=696603715746d40010f8ba3d</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/698d1f738e2d63b8137b1556/original.jpg?1770856307=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
           <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 防潑水休閒鞋</g:product_type>
           <g:custom_label_0>628c67614ec0e3001ea783ef,628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,6b07f63d078fcce6ad24277c</g:custom_label_0>
@@ -30066,25 +29990,6 @@
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>黑</color>
         </item>        <item>
-          <g:id>696895a34410227bcfec20f6:696895a103025e000aabdfec</g:id>
-          <g:title>NEUTRAL 三效防護秒穿機能鞋 白紫（防水  耐油  止滑）(36-42)</g:title>
-          <g:description>NEUTRAL 三效防護秒穿機能鞋 白紫（防水  耐油  止滑）(36-42)</g:description>
-          <g:link>https://www.fmshoes.com.tw/products/696895a34410227bcfec20f6?variation=696895a103025e000aabdfec</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a1fe6a279c8ebf98a0eb03b/original.jpg?1780475554=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c537cf8a1b90024f10238</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>2480 TWD</g:price>
-          <g:item_group_id>e74c8b3822d5a5e4d839f42a8e050c3da4c1bb25</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>白紫</color>
-        </item>        <item>
           <g:id>696895a34410227bcfec20f6:696895a103025e000aabdfed</g:id>
           <g:title>NEUTRAL 三效防護秒穿機能鞋 白紫（防水  耐油  止滑）(36-42)</g:title>
           <g:description>NEUTRAL 三效防護秒穿機能鞋 白紫（防水  耐油  止滑）(36-42)</g:description>
@@ -30697,25 +30602,6 @@
           <g:title>NEUTRAL 雲感輕彈增高秒穿鞋 全白(36-44)</g:title>
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/69818938f805d36ea1c9c017?variation=698189360e05b800149d44a0</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/69e97c9d26b643f3cafb4584/original.jpg?1776909468=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 小白鞋</g:product_type>
-          <g:custom_label_0>628c537cf8a1b90024f10238,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>1890 TWD</g:price>
-          <g:item_group_id>df6d6bd596822b386fb91ac9fe85d34bf99803c7</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>全白</color>
-        </item>        <item>
-          <g:id>69818938f805d36ea1c9c017:698189360e05b800149d44a2</g:id>
-          <g:title>NEUTRAL 雲感輕彈增高秒穿鞋 全白(36-44)</g:title>
-          <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
-          <g:link>https://www.fmshoes.com.tw/products/69818938f805d36ea1c9c017?variation=698189360e05b800149d44a2</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/69e97c9d26b643f3cafb4584/original.jpg?1776909468=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
           <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 小白鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
@@ -31588,25 +31474,6 @@
           <g:title>NEUTRAL 全地形機能風瑪莉珍鞋 全黑(36-42)</g:title>
           <g:description>NEUTRAL 全地形機能風瑪莉珍鞋 全黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/69e581684354d82fbce86be7?variation=69e581669b04810010855bfa</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/69e5800da024860b422bcdc8/original.jpg?1776648205=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>2080 TWD</g:price>
-          <g:item_group_id>b3a022a4a8c6733f24524c651b34c4259ca05979</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>全黑</color>
-        </item>        <item>
-          <g:id>69e581684354d82fbce86be7:69e581669b04810010855bfd</g:id>
-          <g:title>NEUTRAL 全地形機能風瑪莉珍鞋 全黑(36-42)</g:title>
-          <g:description>NEUTRAL 全地形機能風瑪莉珍鞋 全黑(36-42)</g:description>
-          <g:link>https://www.fmshoes.com.tw/products/69e581684354d82fbce86be7?variation=69e581669b04810010855bfd</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/69e5800da024860b422bcdc8/original.jpg?1776648205=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
           <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
           <g:custom_label_0>642a66d514ea9a001a4e6c84,628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,627e1d42a926950021b28100</g:custom_label_0>
@@ -33170,6 +33037,24 @@
           <g:title>FM SHOES 全真皮足弓減壓牛巴革饅頭鞋 淺藍(36-44)</g:title>
           <g:description>FM SHOES 全真皮足弓減壓牛巴革饅頭鞋 淺藍(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6a0d1dac53f437568ecdceb4?variation=6a0d1e547027e0000e1a5ed5</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a17ee6d29f28e000c9dd588/original.jpg?1779953261=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>c3f9f104c8f51abd87d03cda986c2f2e7180821d</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>淺藍</color>
+        </item>        <item>
+          <g:id>6a0d1dac53f437568ecdceb4:6a0d1e547027e0000e1a5ed7</g:id>
+          <g:title>FM SHOES 全真皮足弓減壓牛巴革饅頭鞋 淺藍(36-44)</g:title>
+          <g:description>FM SHOES 全真皮足弓減壓牛巴革饅頭鞋 淺藍(36-44)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6a0d1dac53f437568ecdceb4?variation=6a0d1e547027e0000e1a5ed7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6a17ee6d29f28e000c9dd588/original.jpg?1779953261=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
           <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
@@ -38746,9 +38631,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7d6</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -38765,9 +38650,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7d7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -38784,9 +38669,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7d8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -38803,9 +38688,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7d9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -38822,9 +38707,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7da</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -38841,9 +38726,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7db</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -38860,9 +38745,9 @@
           <g:description>FM SHOES 厚底輕量雙釦環工程靴 黑(36-42)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa0b15fcf9b821425759be3?variation=6aa0b15c9e62a9000cf0a7dc</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57ecf13ec78304b6b4eb8/original.jpg?1792376526=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 長靴</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -39282,7 +39167,7 @@
           <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
           <g:custom_label_1>628c537cf8a1b90024f10238,628c5462c9c9100012ddd597,627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>preorder</g:availability>
           <g:price>2980 TWD</g:price>
           <g:item_group_id>270907cc9f4710bed74a58feb0be8dd02cfb32c7</g:item_group_id>
           <g:brand>FM SHOES</g:brand>
@@ -39339,7 +39224,7 @@
           <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
           <g:custom_label_1>628c537cf8a1b90024f10238,628c5462c9c9100012ddd597,627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>preorder</g:availability>
           <g:price>2980 TWD</g:price>
           <g:item_group_id>270907cc9f4710bed74a58feb0be8dd02cfb32c7</g:item_group_id>
           <g:brand>FM SHOES</g:brand>
@@ -39810,9 +39695,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e5395</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39829,9 +39714,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e5396</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39848,9 +39733,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e5397</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39867,9 +39752,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e5398</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39886,9 +39771,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e5399</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39905,9 +39790,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e539a</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39924,9 +39809,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e539b</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39943,9 +39828,9 @@
           <g:description>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6aa8b24be206d48a542f4c36?variation=6aa8b248b359c800140e539c</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac45f89080cf028d7fcc850/original.jpg?1791254408=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
+          <g:custom_label_0>628c537cf8a1b90024f10238,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
@@ -39962,9 +39847,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208ce6</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -39981,9 +39866,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208ce7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40000,9 +39885,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208ce8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40019,9 +39904,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208ce9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40038,9 +39923,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208cea</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40057,9 +39942,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208ceb</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40076,9 +39961,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208cec</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40095,9 +39980,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208ced</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40114,9 +39999,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf111436babee6115a3c8?variation=6abdf10f490f290012208cee</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad5870079ed75000c73a237/original.jpg?1792378624=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:custom_label_1>63a3d4fc9d40e30020e0ad13</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40133,9 +40018,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a02</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40152,9 +40037,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a03</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40171,9 +40056,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a04</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40190,9 +40075,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a05</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40209,9 +40094,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a06</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40228,9 +40113,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a07</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40247,9 +40132,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a08</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40266,9 +40151,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf1e4811841fac734ffa0?variation=6abdf1e283be560009712a09</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58837f1eaae1e7c0eec5f/original.jpg?1792378934=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40285,9 +40170,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aee6</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40304,9 +40189,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aee7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40323,9 +40208,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aee8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40342,9 +40227,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aee9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40361,9 +40246,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aeea</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40380,9 +40265,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aeeb</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40399,9 +40284,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aeec</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40418,9 +40303,9 @@
           <g:description>    版 型 正常版(但腳版偏寬偏肉喜歡舒適可以大一號)   產 地 台灣   鞋 面 超纖皮料   內 裏 真豚皮乳膠鞋墊   鞋 底 橡膠防滑刻紋底   重 量 600公克 跟 型     筒 高  筒 圍  </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf2c83b29c307719167a4?variation=6abdf2c6d6b409000860aeed</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad588b71038b14a3af4ba31/original.jpg?1792379063=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40437,9 +40322,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f38</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40456,9 +40341,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f39</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40475,9 +40360,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f3a</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40494,9 +40379,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f3b</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40513,9 +40398,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f3c</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40532,9 +40417,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f3d</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40551,9 +40436,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f3e</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40570,9 +40455,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f3f</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40589,9 +40474,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 深灰(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdf9e5266dd21d4a22253f?variation=6abdf9e22c6aaa00098a6f40</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58972afcdf27976ef3b1f/original.jpg?1792379249=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40608,9 +40493,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f4716</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40627,9 +40512,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f4717</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40646,9 +40531,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f4718</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40665,9 +40550,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f4719</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40684,9 +40569,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f471a</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40703,9 +40588,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f471b</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40722,9 +40607,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f471c</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40741,9 +40626,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f471d</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40760,9 +40645,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 咖啡(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfccf1038a75d926cfe1e?variation=6abdfccce7adbc00084f471e</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58b98f3d1420018bffb3f/original.jpg?1792379799=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40779,9 +40664,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d5596</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40798,9 +40683,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d5597</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40817,9 +40702,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d5598</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40836,9 +40721,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d5599</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40855,9 +40740,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d559a</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40874,9 +40759,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d559b</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40893,9 +40778,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d559c</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40912,9 +40797,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d559d</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40931,9 +40816,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 卡其(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfd51c46d5cd6cc26a0ea?variation=6abdfd4f75585b000a0d559e</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58c5a44e8a112d9d6f793/original.jpg?1792379994=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84</g:custom_label_0>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40950,9 +40835,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af0d</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40969,9 +40854,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af0e</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -40988,9 +40873,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af0f</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41007,9 +40892,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af10</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41026,9 +40911,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af11</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41045,9 +40930,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af12</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41064,9 +40949,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af13</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41083,9 +40968,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 棕(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfde53d3f236fc2de2e48?variation=6abdfde2d6b409001060af14</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58d10001d111ff8f5b56e/original.jpg?1792380176=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c67614ec0e3001ea783ef,627e1d42a926950021b28100,642a66d514ea9a001a4e6c84</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41102,9 +40987,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0b5</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41121,9 +41006,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0b6</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41140,9 +41025,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0b7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41159,9 +41044,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0b8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41178,9 +41063,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0b9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41197,9 +41082,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0ba</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41216,9 +41101,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0bb</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41235,9 +41120,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfe65b237f9f169abd77e?variation=6abdfe62c446690017c0f0bc</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58e24a69679000e87b0f8/original.jpg?1792380452=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
           <g:custom_label_0>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41254,28 +41139,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e0777</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
-          <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>2280 TWD</g:price>
-          <g:item_group_id>60cc3e8b893710d08840aa46cb64c1da4bb47adc</g:item_group_id>
-          <g:brand>FM SHOES</g:brand>
-          <g:age_group>all ages</g:age_group>
-          <g:gender>unisex</g:gender>
-          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
-          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
-          <color>亮紫</color>
-        </item>        <item>
-          <g:id>6abdfef5c0b0fb6683b9bbf3:6abdfef22ad4b2000c3e0778</g:id>
-          <g:title>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:title>
-          <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
-          <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e0778</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41292,9 +41158,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e0779</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41311,9 +41177,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e077a</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41330,9 +41196,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e077b</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41349,9 +41215,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e077c</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41368,9 +41234,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e077d</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41387,9 +41253,9 @@
           <g:description>FM SHOES 全真皮足弓麂皮饅頭鞋 亮紫(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abdfef5c0b0fb6683b9bbf3?variation=6abdfef22ad4b2000c3e077e</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad58eca85d2970764fa742b/original.jpg?1792380618=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c53ca70aa24000f0df254</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c67614ec0e3001ea783ef</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 平底鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41406,9 +41272,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc3fa</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41425,9 +41291,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc3fb</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41444,9 +41310,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc3fc</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41463,9 +41329,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc3fd</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41482,9 +41348,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc3fe</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41501,9 +41367,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc3ff</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41520,9 +41386,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc400</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41539,9 +41405,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc401</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41558,9 +41424,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 棕(36-44)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0c931548d75102a31215?variation=6abf0c90b89b0100148bc402</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57d4570a826bec6300f7f/original.jpg?1792376133=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
-          <g:custom_label_1>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a,63a3d4fc9d40e30020e0ad13</g:custom_label_0>
+          <g:custom_label_1>642a66d514ea9a001a4e6c84</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41577,9 +41443,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c2</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41596,9 +41462,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c3</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41615,9 +41481,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c4</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41634,9 +41500,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c5</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41653,9 +41519,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c6</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41672,9 +41538,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41691,9 +41557,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41710,9 +41576,9 @@
           <g:description>FM SHOES 全真皮足弓減壓麂皮半包拖饅頭鞋 紫紅(36-43)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0d931e2b245c9eb1cf11?variation=6abf0d90901d120016c467c9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad57e1de95a3d001648353b/original.jpg?1792376349=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>627e1d42a926950021b28100,63a3d3b70df63a001da2486a</g:custom_label_1>
+          <g:product_type>FM SHOES 訂製 &gt; 真皮饅頭鞋</g:product_type>
+          <g:custom_label_0>63a3d4fc9d40e30020e0ad13,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef,627e1d42a926950021b28100</g:custom_label_0>
+          <g:custom_label_1>63a3d3b70df63a001da2486a</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
@@ -41729,9 +41595,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712cff</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41748,9 +41614,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712d00</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41767,9 +41633,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712d01</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41786,9 +41652,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712d02</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41805,9 +41671,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712d03</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41824,9 +41690,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712d04</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41843,9 +41709,9 @@
           <g:description>        </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf0e7cc0b0fb69d5b9bbf2?variation=6abf0e7983be56000b712d05</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ac4601f82cb285b64b0da34/original.jpg?1791254559=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>628c53ca70aa24000f0df254,642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>63a3d3b70df63a001da2486a,628c537cf8a1b90024f10238</g:custom_label_1>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 戶外機能鞋</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c67614ec0e3001ea783ef,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c537cf8a1b90024f10238</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1980 TWD</g:price>
@@ -41995,9 +41861,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e1</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42014,9 +41880,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e2</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42033,9 +41899,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e3</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42052,9 +41918,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e4</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42071,9 +41937,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e5</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42090,9 +41956,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e6</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42109,9 +41975,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e7</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42128,9 +41994,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42147,9 +42013,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57e9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42166,9 +42032,9 @@
           <g:description>NEUTRAL 三效防護秒穿機能鞋 冰川灰（防水 耐油 止滑）(36-45)</g:description>
           <g:link>https://www.fmshoes.com.tw/products/6abf108ec469212328e1f1f8?variation=6abf108c11ecfc0014fd57ea</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad56e0380a0220e4af2a48d/original.jpg?1792372227=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
+          <g:product_type>NEUTRAL 輕機能系列鞋款 &gt; 秒穿鞋</g:product_type>
           <g:custom_label_0>628c537cf8a1b90024f10238,63a3d3b70df63a001da2486a,642a66d514ea9a001a4e6c84,628c67614ec0e3001ea783ef</g:custom_label_0>
-          <g:custom_label_1>628c53ca70aa24000f0df254,627e1d42a926950021b28100</g:custom_label_1>
+          <g:custom_label_1>627e1d42a926950021b28100</g:custom_label_1>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2480 TWD</g:price>
@@ -42185,8 +42051,8 @@
           <g:description>    </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6acc4f60a618367fb5d31fe5?variation=6acc4f5e359a7801d720cedb</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad714fc82dc2ce3a9c84079/original.jpg?1792480507=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63e4a0410a780b002005f3f4,628c53ca70aa24000f0df254</g:custom_label_0>
+          <g:product_type>配件 &gt; 生活小館</g:product_type>
+          <g:custom_label_0>63e4a0410a780b002005f3f4</g:custom_label_0>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>169 TWD</g:price>
@@ -42203,8 +42069,8 @@
           <g:description>    </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6acc4f60a618367fb5d31fe5?variation=6acc4f5e359a7801d720ced9</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad714fc82dc2ce3a9c84079/original.jpg?1792480507=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63e4a0410a780b002005f3f4,628c53ca70aa24000f0df254</g:custom_label_0>
+          <g:product_type>配件 &gt; 生活小館</g:product_type>
+          <g:custom_label_0>63e4a0410a780b002005f3f4</g:custom_label_0>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>169 TWD</g:price>
@@ -42221,8 +42087,8 @@
           <g:description>    </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6acc4f60a618367fb5d31fe5?variation=6acc4f5e359a7801d720ceda</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad714fc82dc2ce3a9c84079/original.jpg?1792480507=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63e4a0410a780b002005f3f4,628c53ca70aa24000f0df254</g:custom_label_0>
+          <g:product_type>配件 &gt; 生活小館</g:product_type>
+          <g:custom_label_0>63e4a0410a780b002005f3f4</g:custom_label_0>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>169 TWD</g:price>
@@ -42239,8 +42105,8 @@
           <g:description>    </g:description>
           <g:link>https://www.fmshoes.com.tw/products/6acc4f60a618367fb5d31fe5?variation=6acc4f5e359a7801d720ced8</g:link>
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6ad714fc82dc2ce3a9c84079/original.jpg?1792480507=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
-          <g:product_type>每月新品 &gt; 10.21 NEW</g:product_type>
-          <g:custom_label_0>63e4a0410a780b002005f3f4,628c53ca70aa24000f0df254</g:custom_label_0>
+          <g:product_type>配件 &gt; 生活小館</g:product_type>
+          <g:custom_label_0>63e4a0410a780b002005f3f4</g:custom_label_0>
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>169 TWD</g:price>
@@ -42384,4 +42250,270 @@
           <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
           <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
           <color>卡其</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb482</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb482</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb483</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb483</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb484</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb484</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb485</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb485</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb486</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb486</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb487</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb487</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae805fdca785a04bca56ee3:6ae805f9e13f8f000e6eb488</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 黑(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae805fdca785a04bca56ee3?variation=6ae805f9e13f8f000e6eb488</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea907eb433350017cf6944/original.jpg?1793757310=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>627e1d42a926950021b28100,642a66d514ea9a001a4e6c84,63a3d4fc9d40e30020e0ad13,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,628c53ca70aa24000f0df254</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>e05bd0eed2ccc6d93c484eac8c7d05885197e3fb</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>黑</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd5fd</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd5fd</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd5fe</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd5fe</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd5ff</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd5ff</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd600</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd600</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd601</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd601</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd602</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd602</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
+        </item>        <item>
+          <g:id>6ae8066900acee87a6be1100:6aea916c7f8834000e0bd603</g:id>
+          <g:title>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:title>
+          <g:description>FM SHOES 異材質皮革拼接雙釦厚底騎士靴 咖啡(36-42)</g:description>
+          <g:link>https://www.fmshoes.com.tw/products/6ae8066900acee87a6be1100?variation=6aea916c7f8834000e0bd603</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9128156aa467e7d2d440/original.jpg?1793757480=&amp;owner_id=627e1d404e691000311b0a4f</g:image_link>
+          <g:product_type>每月新品 &gt; 12.01 NEW</g:product_type>
+          <g:custom_label_0>642a66d514ea9a001a4e6c84,627e1d42a926950021b28100,628c53ca70aa24000f0df254,63a3d3b70df63a001da2486a</g:custom_label_0>
+          <g:custom_label_1>628c67614ec0e3001ea783ef,63a3d4fc9d40e30020e0ad13</g:custom_label_1>
+          <g:condition>new</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2280 TWD</g:price>
+          <g:item_group_id>bd33ab6e408cba093a302d74942d83cd34cb824f</g:item_group_id>
+          <g:brand>FM SHOES</g:brand>
+          <g:age_group>all ages</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:fb_product_category>clothing &amp; accessories &gt; shoes &amp; footwear</g:fb_product_category>
+          <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
+          <color>咖啡</color>
         </item>    </channel></rss>
